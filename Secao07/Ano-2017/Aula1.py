@@ -25,11 +25,15 @@ def carregar_despesas(deputado):
             if desp[0].text == deputado:
                 if desp[18].tag == 'vlrLiquido':
                     categoria_despesa = desp[8].text
-                    valor_despesa = desp[18].text
+                    valor_despesa = desp[18].text or ""
 
-                    if ", " not in valor_despesa:
-                        valor_despesa = valor_despesa.strip() + ",00"
-                    valor_despesa = float(valor_despesa.replace(',', '.'))
+                    valor_despesa = valor_despesa.strip()
+                    if ',' not in valor_despesa:
+                        valor_despesa = valor_despesa + ",00"
+
+                    valor_despesa = float(
+                        valor_despesa.replace('.', '').replace(',', '.')
+                    )
 
                     if categoria_despesa in categorias:
                         categorias[categoria_despesa] = float(categorias[categoria_despesa]) + valor_despesa
