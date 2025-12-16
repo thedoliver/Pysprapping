@@ -1,7 +1,7 @@
 import scrapy
 
-class citacoesSpider(sprapy.Spider):
-    name = "citacies4"
+class citacoesSpider(scrapy.Spider):
+    name = "citacoes4"
 
     start_urls = [
         "https://quotes.toscrape.com/page/1/",
