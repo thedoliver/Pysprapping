@@ -4,8 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5e50f14e-1af6-4a8e-a8ff-72f398dc7849" name="Changes" comment="feat: Seção 7 - xpath">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+    <list default="true" id="5e50f14e-1af6-4a8e-a8ff-72f398dc7849" name="Changes" comment="feat: Seção 8 - projeto scrapy iniciado">
+      <change afterPath="$PROJECT_DIR$/aulasscrapy/aulasscrapy/spiders/citacoes2_spider.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/aulasscrapy/aulasscrapy/spiders/citacoes3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/aulasscrapy/aulasscrapy/spiders/citacoes_spider.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -16,8 +18,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Python Script" />
         <option value="HTML File" />
+        <option value="Python Script" />
       </list>
     </option>
   </component>
@@ -44,6 +46,7 @@
     "Python.RegEx.executor": "Run",
     "Python.beautifilSoup2.executor": "Run",
     "Python.beautifulSoup.executor": "Run",
+    "Python.citacoes_spider.executor": "Run",
     "Python.error_treatment.executor": "Run",
     "Python.error_treatment2.executor": "Run",
     "Python.error_treatment3.executor": "Run",
@@ -61,7 +64,7 @@
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "master",
     "last_opened_file_path": "C:/Users/thedo/PycharmProjects/PythonScrapping/MeuSite",
-    "settings.editor.selected.configurable": "editor.preferences.completion"
+    "settings.editor.selected.configurable": "editor.preferences.inline.completion"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -130,7 +133,15 @@
       <option name="project" value="LOCAL" />
       <updated>1765578427506</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="feat: Seção 8 - projeto scrapy iniciado">
+      <option name="closed" value="true" />
+      <created>1765647788127</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1765647788127</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -149,6 +160,7 @@
     <MESSAGE value="feat: Seção 6 - Beautiful soup" />
     <MESSAGE value="feat: Seção 7 - lxml" />
     <MESSAGE value="feat: Seção 7 - xpath" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: Seção 7 - xpath" />
+    <MESSAGE value="feat: Seção 8 - projeto scrapy iniciado" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: Seção 8 - projeto scrapy iniciado" />
   </component>
 </project>
