@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5e50f14e-1af6-4a8e-a8ff-72f398dc7849" name="Changes" comment="feat: Seção 8 - projeto scrapy citacoes">
-      <change afterPath="$PROJECT_DIR$/aulasscrapy/aulasscrapy/spiders/citacoes4.py" afterDir="false" />
+    <list default="true" id="5e50f14e-1af6-4a8e-a8ff-72f398dc7849" name="Changes" comment="secao 8: Feed URI arquivo json gerado">
+      <change afterPath="$PROJECT_DIR$/aulasscrapy/aulasscrapy/spiders/citacoes5.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -146,7 +147,23 @@
       <option name="project" value="LOCAL" />
       <updated>1765844261249</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="secao 8: Feed URI export">
+      <option name="closed" value="true" />
+      <created>1765846672806</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1765846672806</updated>
+    </task>
+    <task id="LOCAL-00009" summary="secao 8: Feed URI arquivo json gerado">
+      <option name="closed" value="true" />
+      <created>1765846892147</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1765846892147</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -167,6 +184,8 @@
     <MESSAGE value="feat: Seção 7 - xpath" />
     <MESSAGE value="feat: Seção 8 - projeto scrapy iniciado" />
     <MESSAGE value="feat: Seção 8 - projeto scrapy citacoes" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: Seção 8 - projeto scrapy citacoes" />
+    <MESSAGE value="secao 8: Feed URI export" />
+    <MESSAGE value="secao 8: Feed URI arquivo json gerado" />
+    <option name="LAST_COMMIT_MESSAGE" value="secao 8: Feed URI arquivo json gerado" />
   </component>
 </project>
