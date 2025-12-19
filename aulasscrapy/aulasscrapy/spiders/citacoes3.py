@@ -5,7 +5,7 @@ class CitacoesSpider(scrapy.Spider):
 
     start_urls = [
             "https://quotes.toscrape.com/page/1/",
-            "https://quotes.toscrape.com/page/2/",
+            "https://quotes.toscrape.com/page/2/"
         ]
 
     def parse(self, response):

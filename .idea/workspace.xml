@@ -4,9 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5e50f14e-1af6-4a8e-a8ff-72f398dc7849" name="Changes" comment="secao 8: Feed URI arquivo json gerado">
-      <change afterPath="$PROJECT_DIR$/aulasscrapy/aulasscrapy/spiders/citacoes5.py" afterDir="false" />
+    <list default="true" id="5e50f14e-1af6-4a8e-a8ff-72f398dc7849" name="Changes" comment="secao 8: Identificar links que navega pra proxima pagina">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/aulasscrapy/aulasscrapy/spiders/citacoes3.py" beforeDir="false" afterPath="$PROJECT_DIR$/aulasscrapy/aulasscrapy/spiders/citacoes3.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/aulasscrapy/aulasscrapy/spiders/citacoes5.py" beforeDir="false" afterPath="$PROJECT_DIR$/aulasscrapy/aulasscrapy/spiders/citacoes5.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -163,7 +164,15 @@
       <option name="project" value="LOCAL" />
       <updated>1765846892147</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="secao 8: Identificar links que navega pra proxima pagina">
+      <option name="closed" value="true" />
+      <created>1765931653987</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1765931653987</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -186,6 +195,7 @@
     <MESSAGE value="feat: Seção 8 - projeto scrapy citacoes" />
     <MESSAGE value="secao 8: Feed URI export" />
     <MESSAGE value="secao 8: Feed URI arquivo json gerado" />
-    <option name="LAST_COMMIT_MESSAGE" value="secao 8: Feed URI arquivo json gerado" />
+    <MESSAGE value="secao 8: Identificar links que navega pra proxima pagina" />
+    <option name="LAST_COMMIT_MESSAGE" value="secao 8: Identificar links que navega pra proxima pagina" />
   </component>
 </project>
