@@ -4,9 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5e50f14e-1af6-4a8e-a8ff-72f398dc7849" name="Changes" comment="secao 8: refactor Identificar links que navega pra proxima pagina">
-      <change afterPath="$PROJECT_DIR$/Secao09/api.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Secao09/jsonlib.py" afterDir="false" />
+    <list default="true" id="5e50f14e-1af6-4a8e-a8ff-72f398dc7849" name="Changes" comment="secao 9: consumido api e json">
+      <change afterPath="$PROJECT_DIR$/Secao08/Scrapy Framework" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Secao10/arquivosdemidia.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Secao10/getImage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Secao14/selenium.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -180,7 +182,15 @@
       <option name="project" value="LOCAL" />
       <updated>1766105095744</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="secao 9: consumido api e json">
+      <option name="closed" value="true" />
+      <created>1766269355860</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1766269355860</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -205,6 +215,7 @@
     <MESSAGE value="secao 8: Feed URI arquivo json gerado" />
     <MESSAGE value="secao 8: Identificar links que navega pra proxima pagina" />
     <MESSAGE value="secao 8: refactor Identificar links que navega pra proxima pagina" />
-    <option name="LAST_COMMIT_MESSAGE" value="secao 8: refactor Identificar links que navega pra proxima pagina" />
+    <MESSAGE value="secao 9: consumido api e json" />
+    <option name="LAST_COMMIT_MESSAGE" value="secao 9: consumido api e json" />
   </component>
 </project>
