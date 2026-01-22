@@ -4,11 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5e50f14e-1af6-4a8e-a8ff-72f398dc7849" name="Changes" comment="secao 10: armazenando dados parte 1">
-      <change afterPath="$PROJECT_DIR$/Secao10/exportar_csv.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Secao10/exportar_csv2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Secao10/ler_csv.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Secao10/mysql.py" afterDir="false" />
+    <list default="true" id="5e50f14e-1af6-4a8e-a8ff-72f398dc7849" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Secao10/exportar_csv3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Secao10/scrapingTable.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -38,39 +36,39 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "DefaultHtmlFileTemplate": "HTML File",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.Aula1.executor": "Run",
-    "Python.RegEx.executor": "Run",
-    "Python.beautifilSoup2.executor": "Run",
-    "Python.beautifulSoup.executor": "Run",
-    "Python.citacoes_spider.executor": "Run",
-    "Python.csv.executor": "Run",
-    "Python.error_treatment.executor": "Run",
-    "Python.error_treatment2.executor": "Run",
-    "Python.error_treatment3.executor": "Run",
-    "Python.exportar_csv.executor": "Run",
-    "Python.exportar_csv2.executor": "Run",
-    "Python.ler_xml_camara.executor": "Run",
-    "Python.lxml2.executor": "Run",
-    "Python.primeiro_web_scrapper.executor": "Run",
-    "Python.pythonlxml.executor": "Run",
-    "Python.regexBs.executor": "Run",
-    "Python.regexBs2.executor": "Run",
-    "Python.times.executor": "Run",
-    "Python.xpath.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "C:/Users/thedo/PycharmProjects/PythonScrapping/MeuSite",
-    "settings.editor.selected.configurable": "editor.preferences.inline.completion"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.Aula1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.RegEx.executor&quot;: &quot;Run&quot;,
+    &quot;Python.beautifilSoup2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.beautifulSoup.executor&quot;: &quot;Run&quot;,
+    &quot;Python.citacoes_spider.executor&quot;: &quot;Run&quot;,
+    &quot;Python.csv.executor&quot;: &quot;Run&quot;,
+    &quot;Python.error_treatment.executor&quot;: &quot;Run&quot;,
+    &quot;Python.error_treatment2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.error_treatment3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.exportar_csv.executor&quot;: &quot;Run&quot;,
+    &quot;Python.exportar_csv2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.ler_xml_camara.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lxml2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.primeiro_web_scrapper.executor&quot;: &quot;Run&quot;,
+    &quot;Python.pythonlxml.executor&quot;: &quot;Run&quot;,
+    &quot;Python.regexBs.executor&quot;: &quot;Run&quot;,
+    &quot;Python.regexBs2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.times.executor&quot;: &quot;Run&quot;,
+    &quot;Python.xpath.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/thedo/PycharmProjects/PythonScrapping/MeuSite&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.inline.completion&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\thedo\PycharmProjects\PythonScrapping\MeuSite" />
@@ -201,7 +199,15 @@
       <option name="project" value="LOCAL" />
       <updated>1766448902550</updated>
     </task>
-    <option name="localTasksCounter" value="14" />
+    <task id="LOCAL-00014" summary="secao 10: armazenando dados parte 2 conectando com MySQL">
+      <option name="closed" value="true" />
+      <created>1766793871691</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1766793871691</updated>
+    </task>
+    <option name="localTasksCounter" value="15" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -228,6 +234,7 @@
     <MESSAGE value="secao 8: refactor Identificar links que navega pra proxima pagina" />
     <MESSAGE value="secao 9: consumido api e json" />
     <MESSAGE value="secao 10: armazenando dados parte 1" />
-    <option name="LAST_COMMIT_MESSAGE" value="secao 10: armazenando dados parte 1" />
+    <MESSAGE value="secao 10: armazenando dados parte 2 conectando com MySQL" />
+    <option name="LAST_COMMIT_MESSAGE" value="secao 10: armazenando dados parte 2 conectando com MySQL" />
   </component>
 </project>
